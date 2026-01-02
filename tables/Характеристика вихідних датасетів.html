@@ -1,0 +1,150 @@
+<style>
+  .adapt-table {
+    border-collapse: collapse;
+    width: 100%;
+    font-family: 'Times New Roman', serif;
+    font-size: 13px;
+  }
+
+  .adapt-table caption {
+    caption-side: top;
+    text-align: left;
+    font-weight: bold;
+    margin-bottom: 6px;
+  }
+
+  .adapt-table th,
+  .adapt-table td {
+    border: 1px solid #999;
+    padding: 6px 8px;
+    vertical-align: top;
+  }
+
+  .adapt-table thead th {
+    background-color: #f0f0f0;
+    text-align: center;
+  }
+
+  .adapt-table tbody tr:nth-child(even) {
+    background-color: #fafafa;
+  }
+
+  .adapt-table tbody th {
+    text-align: left;
+  }
+</style>
+
+<table class="adapt-table">
+  <caption>
+    Таблиця 4.1 – Характеристика вихідних датасетів
+  </caption>
+  <thead>
+    <tr>
+      <th style="width: 12%">Тип датасету</th>
+      <th style="width: 10%">Кількість полів</th>
+      <th style="width: 32%">Перелік та короткий опис полів</th>
+      <th style="width: 26%">Типові діапазони значень</th>
+      <th style="width: 20%">Доступні розміри JSON-підмножин</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>weather</strong><br />(погодні вимірювання)</td>
+      <td>6</td>
+      <td>
+        <ul style="margin: 0 0 0 16px; padding-left: 0">
+          <li>
+            <strong>Location</strong> – назва міста (San Diego, New York,
+            Chicago тощо);
+          </li>
+          <li><strong>Date_Time</strong> – дата та час спостереження;</li>
+          <li><strong>Temperature_C</strong> – температура повітря, °C;</li>
+          <li><strong>Humidity_pct</strong> – відносна вологість, %;</li>
+          <li>
+            <strong>Precipitation_mm</strong> – кількість опадів за інтервал,
+            мм;
+          </li>
+          <li><strong>Wind_Speed_kmh</strong> – швидкість вітру, км/год.</li>
+        </ul>
+      </td>
+      <td>
+        <ul style="margin: 0 0 0 16px; padding-left: 0">
+          <li>
+            <strong>Location</strong>: обмежена множина великих міст США (New
+            York, Los Angeles, Houston, San Diego, San Jose, Phoenix тощо);
+          </li>
+          <li>
+            <strong>Date_Time</strong>: часовий ряд у межах одного року
+            (2024&nbsp;р.), з кроком у години/дні;
+          </li>
+          <li>
+            <strong>Temperature_C</strong>: приблизно від −9&nbsp;°C до
+            +40&nbsp;°C;
+          </li>
+          <li><strong>Humidity_pct</strong>: орієнтовно 30–90&nbsp;%;</li>
+          <li><strong>Precipitation_mm</strong>: від 0 до ≈10&nbsp;мм;</li>
+          <li>
+            <strong>Wind_Speed_kmh</strong>: від близько 0 до ≈30&nbsp;км/год.
+          </li>
+        </ul>
+      </td>
+      <td>
+        Для кожного піднабору:
+        <ul style="margin: 0 0 0 16px; padding-left: 0">
+          <li><code>weather_data_first_100.json</code>;</li>
+          <li><code>weather_data_first_1000.json</code>;</li>
+          <li><code>weather_data_first_10000.json</code>;</li>
+          <li><code>weather_data_first_100000.json</code>;</li>
+          <li><code>weather_data_first_1000000.json</code>.</li>
+        </ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td><strong>taxi</strong><br />(дані про поїздки таксі)</td>
+      <td>5</td>
+      <td>
+        <ul style="margin: 0 0 0 16px; padding-left: 0">
+          <li>
+            <strong>passenger_count</strong> – кількість пасажирів у поїздці;
+          </li>
+          <li><strong>trip_distance</strong> – довжина поїздки, км;</li>
+          <li><strong>payment_type</strong> – спосіб оплати (Card, Cash);</li>
+          <li>
+            <strong>fare_amount</strong> – сума тарифу (вартість поїздки), грош.
+            од.;
+          </li>
+          <li><strong>duration</strong> – тривалість поїздки, хв.</li>
+        </ul>
+      </td>
+      <td>
+        <ul style="margin: 0 0 0 16px; padding-left: 0">
+          <li><strong>passenger_count</strong>: від 1 до 5 пасажирів;</li>
+          <li><strong>trip_distance</strong>: орієнтовно 0,3–5,0&nbsp;км;</li>
+          <li>
+            <strong>payment_type</strong>: категоріальні значення
+            <em>Card</em> / <em>Cash</em>;
+          </li>
+          <li>
+            <strong>fare_amount</strong>: приблизно 4,4–24,0&nbsp;умовних
+            одиниць;
+          </li>
+          <li>
+            <strong>duration</strong>: близько 2–28&nbsp;хв (короткі міські
+            поїздки).
+          </li>
+        </ul>
+      </td>
+      <td>
+        Для кожного піднабору:
+        <ul style="margin: 0 0 0 16px; padding-left: 0">
+          <li><code>taxi_trip_data_first_100.json</code>;</li>
+          <li><code>taxi_trip_data_first_1000.json</code>;</li>
+          <li><code>taxi_trip_data_first_10000.json</code>;</li>
+          <li><code>taxi_trip_data_first_100000.json</code>;</li>
+          <li><code>taxi_trip_data_first_1000000.json</code>.</li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>

@@ -1,0 +1,802 @@
+[
+  {
+    "Location": "San Diego",
+    "Date_Time": "2024-01-14 21:12:46",
+    "Temperature_C": 10.6830010947,
+    "Humidity_pct": 41.1957535669,
+    "Precipitation_mm": 4.0201187157,
+    "Wind_Speed_kmh": 8.2335402469
+  },
+  {
+    "Location": "San Diego",
+    "Date_Time": "2024-05-17 15:22:10",
+    "Temperature_C": 8.7341397824,
+    "Humidity_pct": 58.3191073955,
+    "Precipitation_mm": 9.1116234482,
+    "Wind_Speed_kmh": 27.7151612569
+  },
+  {
+    "Location": "San Diego",
+    "Date_Time": "2024-05-11 09:30:59",
+    "Temperature_C": 11.6324363129,
+    "Humidity_pct": 38.8201752692,
+    "Precipitation_mm": 4.6075113771,
+    "Wind_Speed_kmh": 28.7329512882
+  },
+  {
+    "Location": "Philadelphia",
+    "Date_Time": "2024-02-26 17:32:39",
+    "Temperature_C": -8.6289758957,
+    "Humidity_pct": 54.074473976,
+    "Precipitation_mm": 3.1837197478,
+    "Wind_Speed_kmh": 26.3673026725
+  },
+  {
+    "Location": "San Antonio",
+    "Date_Time": "2024-04-29 13:23:51",
+    "Temperature_C": 39.8082129746,
+    "Humidity_pct": 72.8999079529,
+    "Precipitation_mm": 9.5982821367,
+    "Wind_Speed_kmh": 29.8986216693
+  },
+  {
+    "Location": "San Diego",
+    "Date_Time": "2024-01-21 08:54:56",
+    "Temperature_C": 27.3410548691,
+    "Humidity_pct": 49.0232360683,
+    "Precipitation_mm": 9.1665433027,
+    "Wind_Speed_kmh": 27.4738960845
+  },
+  {
+    "Location": "San Jose",
+    "Date_Time": "2024-01-13 02:10:54",
+    "Temperature_C": 1.881883368,
+    "Humidity_pct": 65.7423245369,
+    "Precipitation_mm": 0.2217090432,
+    "Wind_Speed_kmh": 1.0731117811
+  },
+  {
+    "Location": "New York",
+    "Date_Time": "2024-01-25 19:04:34",
+    "Temperature_C": -6.894765541,
+    "Humidity_pct": 30.8048940082,
+    "Precipitation_mm": 8.0276235142,
+    "Wind_Speed_kmh": 16.8483368652
+  },
+  {
+    "Location": "New York",
+    "Date_Time": "2024-03-29 05:20:30",
+    "Temperature_C": 0.9635448944,
+    "Humidity_pct": 38.819157641,
+    "Precipitation_mm": 3.6401291687,
+    "Wind_Speed_kmh": 7.9890239717
+  },
+  {
+    "Location": "San Jose",
+    "Date_Time": "2024-05-18 09:14:02",
+    "Temperature_C": -1.6070880384,
+    "Humidity_pct": 82.1987013132,
+    "Precipitation_mm": 4.1014929715,
+    "Wind_Speed_kmh": 25.6472820704
+  },
+  {
+    "Location": "New York",
+    "Date_Time": "2024-03-04 13:47:15",
+    "Temperature_C": 35.145559065,
+    "Humidity_pct": 54.7528656585,
+    "Precipitation_mm": 8.3491949661,
+    "Wind_Speed_kmh": 25.4303100195
+  },
+  {
+    "Location": "Houston",
+    "Date_Time": "2024-03-07 22:03:36",
+    "Temperature_C": 15.8167635681,
+    "Humidity_pct": 80.1199020346,
+    "Precipitation_mm": 3.7600041862,
+    "Wind_Speed_kmh": 16.7521322062
+  },
+  {
+    "Location": "Dallas",
+    "Date_Time": "2024-02-27 21:07:10",
+    "Temperature_C": 32.0168976079,
+    "Humidity_pct": 53.1943706423,
+    "Precipitation_mm": 3.5526710544,
+    "Wind_Speed_kmh": 3.0501963856
+  },
+  {
+    "Location": "Houston",
+    "Date_Time": "2024-05-09 00:53:10",
+    "Temperature_C": 38.6412692641,
+    "Humidity_pct": 85.9527255559,
+    "Precipitation_mm": 0.4707818426,
+    "Wind_Speed_kmh": 20.7792640109
+  },
+  {
+    "Location": "Houston",
+    "Date_Time": "2024-05-12 15:57:55",
+    "Temperature_C": 39.6667719184,
+    "Humidity_pct": 72.7470258115,
+    "Precipitation_mm": 1.2637221589,
+    "Wind_Speed_kmh": 6.4794920974
+  },
+  {
+    "Location": "Philadelphia",
+    "Date_Time": "2024-03-09 01:51:24",
+    "Temperature_C": 28.2901146883,
+    "Humidity_pct": 35.2391696911,
+    "Precipitation_mm": 9.3472047325,
+    "Wind_Speed_kmh": 14.0667646402
+  },
+  {
+    "Location": "San Antonio",
+    "Date_Time": "2024-02-10 15:05:28",
+    "Temperature_C": 16.3497895004,
+    "Humidity_pct": 65.8126073101,
+    "Precipitation_mm": 0.1090902177,
+    "Wind_Speed_kmh": 6.5970390396
+  },
+  {
+    "Location": "Chicago",
+    "Date_Time": "2024-01-06 02:59:46",
+    "Temperature_C": 26.7868110914,
+    "Humidity_pct": 31.5136144229,
+    "Precipitation_mm": 0.4960240012,
+    "Wind_Speed_kmh": 22.9800953046
+  },
+  {
+    "Location": "San Antonio",
+    "Date_Time": "2024-05-08 16:20:53",
+    "Temperature_C": 35.1795476379,
+    "Humidity_pct": 35.0830709963,
+    "Precipitation_mm": 9.5972941061,
+    "Wind_Speed_kmh": 4.5078627058
+  },
+  {
+    "Location": "San Diego",
+    "Date_Time": "2024-01-31 05:38:46",
+    "Temperature_C": 14.6058192276,
+    "Humidity_pct": 66.6422351815,
+    "Precipitation_mm": 1.5156371325,
+    "Wind_Speed_kmh": 29.4318902009
+  },
+  {
+    "Location": "San Diego",
+    "Date_Time": "2024-01-25 12:59:32",
+    "Temperature_C": 33.0233507165,
+    "Humidity_pct": 52.6074849485,
+    "Precipitation_mm": 0.2121426872,
+    "Wind_Speed_kmh": 16.7333248913
+  },
+  {
+    "Location": "New York",
+    "Date_Time": "2024-02-19 12:26:07",
+    "Temperature_C": -7.383810969,
+    "Humidity_pct": 54.089973443,
+    "Precipitation_mm": 1.9057305968,
+    "Wind_Speed_kmh": 6.6370643599
+  },
+  {
+    "Location": "San Antonio",
+    "Date_Time": "2024-02-14 04:43:05",
+    "Temperature_C": 30.7396844119,
+    "Humidity_pct": 85.6037794251,
+    "Precipitation_mm": 9.2505588272,
+    "Wind_Speed_kmh": 24.3759519214
+  },
+  {
+    "Location": "San Jose",
+    "Date_Time": "2024-04-22 03:13:26",
+    "Temperature_C": 34.5396543261,
+    "Humidity_pct": 57.7930098476,
+    "Precipitation_mm": 3.5835595493,
+    "Wind_Speed_kmh": 13.0447450183
+  },
+  {
+    "Location": "Houston",
+    "Date_Time": "2024-01-11 02:53:59",
+    "Temperature_C": -5.2363004371,
+    "Humidity_pct": 58.0542959189,
+    "Precipitation_mm": 4.0728803339,
+    "Wind_Speed_kmh": 24.7540530627
+  },
+  {
+    "Location": "San Jose",
+    "Date_Time": "2024-03-05 21:38:36",
+    "Temperature_C": -1.7332000563,
+    "Humidity_pct": 47.9732061858,
+    "Precipitation_mm": 7.0663814996,
+    "Wind_Speed_kmh": 3.430740852
+  },
+  {
+    "Location": "San Diego",
+    "Date_Time": "2024-03-27 10:44:36",
+    "Temperature_C": 24.3127242857,
+    "Humidity_pct": 57.8692794856,
+    "Precipitation_mm": 9.6937658368,
+    "Wind_Speed_kmh": 23.9471877951
+  },
+  {
+    "Location": "San Antonio",
+    "Date_Time": "2024-02-08 20:45:03",
+    "Temperature_C": 3.0179508359,
+    "Humidity_pct": 49.8682177516,
+    "Precipitation_mm": 6.9066141572,
+    "Wind_Speed_kmh": 6.2120077451
+  },
+  {
+    "Location": "New York",
+    "Date_Time": "2024-01-04 21:41:10",
+    "Temperature_C": 14.5683279619,
+    "Humidity_pct": 41.3501796384,
+    "Precipitation_mm": 3.3427646874,
+    "Wind_Speed_kmh": 4.7812858548
+  },
+  {
+    "Location": "Los Angeles",
+    "Date_Time": "2024-02-15 20:47:24",
+    "Temperature_C": -2.4095113892,
+    "Humidity_pct": 46.8340043219,
+    "Precipitation_mm": 4.5506426562,
+    "Wind_Speed_kmh": 7.4373570985
+  },
+  {
+    "Location": "New York",
+    "Date_Time": "2024-02-02 02:17:13",
+    "Temperature_C": -2.862063146,
+    "Humidity_pct": 53.3951721002,
+    "Precipitation_mm": 5.4733869062,
+    "Wind_Speed_kmh": 28.5194301737
+  },
+  {
+    "Location": "Dallas",
+    "Date_Time": "2024-02-22 14:16:18",
+    "Temperature_C": 12.8657794774,
+    "Humidity_pct": 44.7259115007,
+    "Precipitation_mm": 4.8098649485,
+    "Wind_Speed_kmh": 5.5675500448
+  },
+  {
+    "Location": "Chicago",
+    "Date_Time": "2024-04-16 00:07:29",
+    "Temperature_C": 17.5878201988,
+    "Humidity_pct": 32.8179225365,
+    "Precipitation_mm": 0.1288031167,
+    "Wind_Speed_kmh": 0.2341464002
+  },
+  {
+    "Location": "Houston",
+    "Date_Time": "2024-02-29 23:17:01",
+    "Temperature_C": 7.6303768281,
+    "Humidity_pct": 33.5236106765,
+    "Precipitation_mm": 2.4627477927,
+    "Wind_Speed_kmh": 13.2326963283
+  },
+  {
+    "Location": "Philadelphia",
+    "Date_Time": "2024-04-20 09:34:59",
+    "Temperature_C": 0.3513732575,
+    "Humidity_pct": 88.0151566825,
+    "Precipitation_mm": 1.7953744816,
+    "Wind_Speed_kmh": 21.6654659183
+  },
+  {
+    "Location": "Dallas",
+    "Date_Time": "2024-03-22 02:34:26",
+    "Temperature_C": 17.4394949101,
+    "Humidity_pct": 56.2101608131,
+    "Precipitation_mm": 9.7289708199,
+    "Wind_Speed_kmh": 9.4970265681
+  },
+  {
+    "Location": "Philadelphia",
+    "Date_Time": "2024-03-16 23:47:55",
+    "Temperature_C": 23.4056808356,
+    "Humidity_pct": 78.9145056041,
+    "Precipitation_mm": 7.7677043753,
+    "Wind_Speed_kmh": 3.6757920632
+  },
+  {
+    "Location": "Phoenix",
+    "Date_Time": "2024-01-29 07:08:28",
+    "Temperature_C": 1.5126267855,
+    "Humidity_pct": 89.4178460234,
+    "Precipitation_mm": 5.2101172508,
+    "Wind_Speed_kmh": 7.3329154551
+  },
+  {
+    "Location": "Chicago",
+    "Date_Time": "2024-04-01 03:12:48",
+    "Temperature_C": -2.5626595643,
+    "Humidity_pct": 30.3565926868,
+    "Precipitation_mm": 2.6243279406,
+    "Wind_Speed_kmh": 2.6013571728
+  },
+  {
+    "Location": "New York",
+    "Date_Time": "2024-04-21 10:17:28",
+    "Temperature_C": 8.8630855016,
+    "Humidity_pct": 71.4925443241,
+    "Precipitation_mm": 4.8781069762,
+    "Wind_Speed_kmh": 21.9041863142
+  },
+  {
+    "Location": "Dallas",
+    "Date_Time": "2024-04-03 22:07:55",
+    "Temperature_C": 6.5142835963,
+    "Humidity_pct": 42.0060148086,
+    "Precipitation_mm": 1.4051971702,
+    "Wind_Speed_kmh": 18.3857666424
+  },
+  {
+    "Location": "New York",
+    "Date_Time": "2024-02-19 19:53:31",
+    "Temperature_C": 38.5455344551,
+    "Humidity_pct": 40.4508302757,
+    "Precipitation_mm": 1.1234944723,
+    "Wind_Speed_kmh": 13.2620195532
+  },
+  {
+    "Location": "Philadelphia",
+    "Date_Time": "2024-05-18 02:32:21",
+    "Temperature_C": -2.0152432062,
+    "Humidity_pct": 36.0621929386,
+    "Precipitation_mm": 6.6641360092,
+    "Wind_Speed_kmh": 18.6234649605
+  },
+  {
+    "Location": "San Diego",
+    "Date_Time": "2024-01-24 12:04:12",
+    "Temperature_C": -6.8537653981,
+    "Humidity_pct": 84.6667801681,
+    "Precipitation_mm": 9.0276907298,
+    "Wind_Speed_kmh": 18.2336318612
+  },
+  {
+    "Location": "San Diego",
+    "Date_Time": "2024-03-03 11:02:14",
+    "Temperature_C": 35.6665646034,
+    "Humidity_pct": 74.0609559337,
+    "Precipitation_mm": 1.3287264291,
+    "Wind_Speed_kmh": 24.1612953429
+  },
+  {
+    "Location": "Chicago",
+    "Date_Time": "2024-04-03 12:07:38",
+    "Temperature_C": 7.1661497046,
+    "Humidity_pct": 50.3772725579,
+    "Precipitation_mm": 4.6695528534,
+    "Wind_Speed_kmh": 11.8411653447
+  },
+  {
+    "Location": "Phoenix",
+    "Date_Time": "2024-03-24 22:44:11",
+    "Temperature_C": 34.4536475602,
+    "Humidity_pct": 59.5769727885,
+    "Precipitation_mm": 4.5143227596,
+    "Wind_Speed_kmh": 20.4871504568
+  },
+  {
+    "Location": "Chicago",
+    "Date_Time": "2024-04-05 13:22:42",
+    "Temperature_C": 38.386233259,
+    "Humidity_pct": 74.0497123352,
+    "Precipitation_mm": 6.7929126581,
+    "Wind_Speed_kmh": 3.2924672218
+  },
+  {
+    "Location": "Philadelphia",
+    "Date_Time": "2024-03-26 12:45:39",
+    "Temperature_C": 7.1066030674,
+    "Humidity_pct": 79.1773229219,
+    "Precipitation_mm": 5.7671203869,
+    "Wind_Speed_kmh": 22.3644786307
+  },
+  {
+    "Location": "San Jose",
+    "Date_Time": "2024-05-08 20:16:57",
+    "Temperature_C": 35.0974403814,
+    "Humidity_pct": 40.2258197499,
+    "Precipitation_mm": 6.0884058186,
+    "Wind_Speed_kmh": 20.0133801252
+  },
+  {
+    "Location": "San Diego",
+    "Date_Time": "2024-02-10 22:46:21",
+    "Temperature_C": -5.8558237544,
+    "Humidity_pct": 52.2631378245,
+    "Precipitation_mm": 7.1136593316,
+    "Wind_Speed_kmh": 2.2631668016
+  },
+  {
+    "Location": "Phoenix",
+    "Date_Time": "2024-03-31 18:02:37",
+    "Temperature_C": 4.6443420128,
+    "Humidity_pct": 44.4204049928,
+    "Precipitation_mm": 1.97600954,
+    "Wind_Speed_kmh": 19.3436060235
+  },
+  {
+    "Location": "San Antonio",
+    "Date_Time": "2024-03-15 00:09:26",
+    "Temperature_C": 25.8187655552,
+    "Humidity_pct": 56.5872020453,
+    "Precipitation_mm": 2.8102420122,
+    "Wind_Speed_kmh": 17.7839039203
+  },
+  {
+    "Location": "New York",
+    "Date_Time": "2024-03-27 22:42:17",
+    "Temperature_C": -0.0719821207,
+    "Humidity_pct": 57.8443696223,
+    "Precipitation_mm": 6.4404491301,
+    "Wind_Speed_kmh": 20.61742322
+  },
+  {
+    "Location": "New York",
+    "Date_Time": "2024-02-19 22:13:16",
+    "Temperature_C": 19.4997041232,
+    "Humidity_pct": 30.7269055926,
+    "Precipitation_mm": 0.9612908845,
+    "Wind_Speed_kmh": 9.2144819302
+  },
+  {
+    "Location": "Philadelphia",
+    "Date_Time": "2024-03-15 01:56:40",
+    "Temperature_C": 23.0348927475,
+    "Humidity_pct": 61.8362750633,
+    "Precipitation_mm": 5.9848871953,
+    "Wind_Speed_kmh": 23.0523578052
+  },
+  {
+    "Location": "San Antonio",
+    "Date_Time": "2024-01-18 02:56:20",
+    "Temperature_C": 28.5641527945,
+    "Humidity_pct": 34.8716427915,
+    "Precipitation_mm": 6.1368909669,
+    "Wind_Speed_kmh": 22.2816769409
+  },
+  {
+    "Location": "Chicago",
+    "Date_Time": "2024-01-25 08:21:22",
+    "Temperature_C": 8.7085649747,
+    "Humidity_pct": 85.2346442949,
+    "Precipitation_mm": 6.8967605677,
+    "Wind_Speed_kmh": 20.6168579728
+  },
+  {
+    "Location": "San Jose",
+    "Date_Time": "2024-02-11 04:20:02",
+    "Temperature_C": 39.6852999569,
+    "Humidity_pct": 36.1241449891,
+    "Precipitation_mm": 4.8609760015,
+    "Wind_Speed_kmh": 26.3952454747
+  },
+  {
+    "Location": "San Antonio",
+    "Date_Time": "2024-01-10 14:19:31",
+    "Temperature_C": 38.4747494282,
+    "Humidity_pct": 46.0440668444,
+    "Precipitation_mm": 8.3555485111,
+    "Wind_Speed_kmh": 5.1702375034
+  },
+  {
+    "Location": "Dallas",
+    "Date_Time": "2024-05-06 17:55:33",
+    "Temperature_C": -5.3781870612,
+    "Humidity_pct": 84.4796542631,
+    "Precipitation_mm": 7.5892450878,
+    "Wind_Speed_kmh": 28.5082726386
+  },
+  {
+    "Location": "Houston",
+    "Date_Time": "2024-02-17 19:00:39",
+    "Temperature_C": 36.9760904353,
+    "Humidity_pct": 34.3963480013,
+    "Precipitation_mm": 7.5310802952,
+    "Wind_Speed_kmh": 5.4000625384
+  },
+  {
+    "Location": "Los Angeles",
+    "Date_Time": "2024-02-05 12:16:34",
+    "Temperature_C": 30.7284171423,
+    "Humidity_pct": 64.8817010456,
+    "Precipitation_mm": 2.0749944962,
+    "Wind_Speed_kmh": 29.1293482731
+  },
+  {
+    "Location": "Chicago",
+    "Date_Time": "2024-03-05 19:08:19",
+    "Temperature_C": -2.5840920668,
+    "Humidity_pct": 33.0595978687,
+    "Precipitation_mm": 0.2203415327,
+    "Wind_Speed_kmh": 12.4624422614
+  },
+  {
+    "Location": "Los Angeles",
+    "Date_Time": "2024-02-06 19:02:21",
+    "Temperature_C": 31.7305667592,
+    "Humidity_pct": 65.3324367795,
+    "Precipitation_mm": 3.6733846843,
+    "Wind_Speed_kmh": 19.7103254876
+  },
+  {
+    "Location": "San Jose",
+    "Date_Time": "2024-02-27 23:17:08",
+    "Temperature_C": 34.8825621539,
+    "Humidity_pct": 51.266090752,
+    "Precipitation_mm": 8.1707730922,
+    "Wind_Speed_kmh": 28.5818558742
+  },
+  {
+    "Location": "New York",
+    "Date_Time": "2024-03-16 08:16:23",
+    "Temperature_C": 30.7080395849,
+    "Humidity_pct": 54.762987453,
+    "Precipitation_mm": 6.0513149251,
+    "Wind_Speed_kmh": 4.7235093625
+  },
+  {
+    "Location": "New York",
+    "Date_Time": "2024-05-04 06:50:04",
+    "Temperature_C": 6.9268272375,
+    "Humidity_pct": 85.1874893397,
+    "Precipitation_mm": 4.9836850232,
+    "Wind_Speed_kmh": 13.2039453747
+  },
+  {
+    "Location": "New York",
+    "Date_Time": "2024-02-16 04:53:42",
+    "Temperature_C": 35.4540136604,
+    "Humidity_pct": 48.5055244755,
+    "Precipitation_mm": 6.0410309224,
+    "Wind_Speed_kmh": 20.966400891
+  },
+  {
+    "Location": "San Antonio",
+    "Date_Time": "2024-04-13 01:17:16",
+    "Temperature_C": 35.2053864357,
+    "Humidity_pct": 76.3397037655,
+    "Precipitation_mm": 8.6499207842,
+    "Wind_Speed_kmh": 1.516557604
+  },
+  {
+    "Location": "Los Angeles",
+    "Date_Time": "2024-01-06 19:12:46",
+    "Temperature_C": 33.3354165396,
+    "Humidity_pct": 83.3848007101,
+    "Precipitation_mm": 4.5802791547,
+    "Wind_Speed_kmh": 17.4326283191
+  },
+  {
+    "Location": "San Antonio",
+    "Date_Time": "2024-03-05 22:47:00",
+    "Temperature_C": 33.3130382292,
+    "Humidity_pct": 74.8484414572,
+    "Precipitation_mm": 6.7710097602,
+    "Wind_Speed_kmh": 14.7300667997
+  },
+  {
+    "Location": "San Jose",
+    "Date_Time": "2024-01-18 07:59:09",
+    "Temperature_C": 32.7750079527,
+    "Humidity_pct": 78.2703501235,
+    "Precipitation_mm": 2.1710059507,
+    "Wind_Speed_kmh": 0.6672368771
+  },
+  {
+    "Location": "Dallas",
+    "Date_Time": "2024-01-15 12:05:00",
+    "Temperature_C": -2.9940021456,
+    "Humidity_pct": 58.63210533,
+    "Precipitation_mm": 3.698849637,
+    "Wind_Speed_kmh": 20.0801836167
+  },
+  {
+    "Location": "San Antonio",
+    "Date_Time": "2024-03-13 22:42:03",
+    "Temperature_C": 18.2507361207,
+    "Humidity_pct": 89.9091212162,
+    "Precipitation_mm": 5.5973099311,
+    "Wind_Speed_kmh": 18.7553256971
+  },
+  {
+    "Location": "Dallas",
+    "Date_Time": "2024-04-15 13:57:07",
+    "Temperature_C": -8.9565530127,
+    "Humidity_pct": 80.73161943,
+    "Precipitation_mm": 2.5527578953,
+    "Wind_Speed_kmh": 4.0207646691
+  },
+  {
+    "Location": "Chicago",
+    "Date_Time": "2024-01-22 01:57:10",
+    "Temperature_C": 15.801998932,
+    "Humidity_pct": 51.6222763098,
+    "Precipitation_mm": 1.2582713313,
+    "Wind_Speed_kmh": 23.7223575222
+  },
+  {
+    "Location": "Houston",
+    "Date_Time": "2024-04-04 23:04:10",
+    "Temperature_C": 20.3207567079,
+    "Humidity_pct": 65.5446859111,
+    "Precipitation_mm": 1.9637321828,
+    "Wind_Speed_kmh": 19.6400296133
+  },
+  {
+    "Location": "Philadelphia",
+    "Date_Time": "2024-04-25 01:43:53",
+    "Temperature_C": -5.1293595874,
+    "Humidity_pct": 66.5852729199,
+    "Precipitation_mm": 1.5540255084,
+    "Wind_Speed_kmh": 9.9586186759
+  },
+  {
+    "Location": "Los Angeles",
+    "Date_Time": "2024-05-17 09:13:01",
+    "Temperature_C": -3.0894341377,
+    "Humidity_pct": 58.5591005885,
+    "Precipitation_mm": 5.3291720809,
+    "Wind_Speed_kmh": 20.4740347571
+  },
+  {
+    "Location": "Houston",
+    "Date_Time": "2024-02-17 18:32:10",
+    "Temperature_C": 32.6082883359,
+    "Humidity_pct": 39.6713563951,
+    "Precipitation_mm": 8.4537867641,
+    "Wind_Speed_kmh": 18.499457878
+  },
+  {
+    "Location": "Dallas",
+    "Date_Time": "2024-02-17 00:26:18",
+    "Temperature_C": 13.2343210722,
+    "Humidity_pct": 80.1605074733,
+    "Precipitation_mm": 7.8932325024,
+    "Wind_Speed_kmh": 19.6147647388
+  },
+  {
+    "Location": "Houston",
+    "Date_Time": "2024-03-06 21:37:08",
+    "Temperature_C": 37.515560439,
+    "Humidity_pct": 75.9462431526,
+    "Precipitation_mm": 0.0348623752,
+    "Wind_Speed_kmh": 24.3066169593
+  },
+  {
+    "Location": "Los Angeles",
+    "Date_Time": "2024-05-05 12:20:50",
+    "Temperature_C": 29.2922224272,
+    "Humidity_pct": 37.2500639838,
+    "Precipitation_mm": 1.715967561,
+    "Wind_Speed_kmh": 21.5292978598
+  },
+  {
+    "Location": "San Diego",
+    "Date_Time": "2024-02-02 10:25:50",
+    "Temperature_C": 38.1985579121,
+    "Humidity_pct": 84.9651009666,
+    "Precipitation_mm": 2.7531897838,
+    "Wind_Speed_kmh": 13.6760462791
+  },
+  {
+    "Location": "Phoenix",
+    "Date_Time": "2024-04-30 06:09:27",
+    "Temperature_C": 1.174859018,
+    "Humidity_pct": 59.3899386537,
+    "Precipitation_mm": 1.8790236975,
+    "Wind_Speed_kmh": 4.1590596565
+  },
+  {
+    "Location": "Los Angeles",
+    "Date_Time": "2024-04-03 08:14:36",
+    "Temperature_C": -3.9976372495,
+    "Humidity_pct": 71.7390534371,
+    "Precipitation_mm": 5.1636539407,
+    "Wind_Speed_kmh": 20.2633536557
+  },
+  {
+    "Location": "Philadelphia",
+    "Date_Time": "2024-01-28 04:20:21",
+    "Temperature_C": 1.2618719738,
+    "Humidity_pct": 31.1957880729,
+    "Precipitation_mm": 7.4763546628,
+    "Wind_Speed_kmh": 18.3713689306
+  },
+  {
+    "Location": "Philadelphia",
+    "Date_Time": "2024-05-10 11:49:48",
+    "Temperature_C": 20.9529180485,
+    "Humidity_pct": 45.5175518475,
+    "Precipitation_mm": 9.6450947019,
+    "Wind_Speed_kmh": 13.0365658312
+  },
+  {
+    "Location": "Houston",
+    "Date_Time": "2024-04-16 20:54:49",
+    "Temperature_C": 24.2645686829,
+    "Humidity_pct": 87.3978138085,
+    "Precipitation_mm": 4.1830745419,
+    "Wind_Speed_kmh": 22.9714022412
+  },
+  {
+    "Location": "Houston",
+    "Date_Time": "2024-04-16 13:05:15",
+    "Temperature_C": 29.8668989573,
+    "Humidity_pct": 61.0189277656,
+    "Precipitation_mm": 2.1606355383,
+    "Wind_Speed_kmh": 22.4036181466
+  },
+  {
+    "Location": "San Jose",
+    "Date_Time": "2024-01-22 20:21:51",
+    "Temperature_C": 10.0983946368,
+    "Humidity_pct": 68.8909953025,
+    "Precipitation_mm": 5.010062451,
+    "Wind_Speed_kmh": 2.7402349771
+  },
+  {
+    "Location": "San Antonio",
+    "Date_Time": "2024-01-05 03:41:22",
+    "Temperature_C": 34.3616834305,
+    "Humidity_pct": 39.6314316574,
+    "Precipitation_mm": 6.3226961879,
+    "Wind_Speed_kmh": 15.4520206311
+  },
+  {
+    "Location": "San Diego",
+    "Date_Time": "2024-02-24 16:53:49",
+    "Temperature_C": -8.2485090484,
+    "Humidity_pct": 58.0419353504,
+    "Precipitation_mm": 4.2049661787,
+    "Wind_Speed_kmh": 8.1968001369
+  },
+  {
+    "Location": "San Diego",
+    "Date_Time": "2024-04-18 04:13:11",
+    "Temperature_C": 0.3280063717,
+    "Humidity_pct": 82.2137317267,
+    "Precipitation_mm": 2.5991949545,
+    "Wind_Speed_kmh": 24.225841982
+  },
+  {
+    "Location": "San Jose",
+    "Date_Time": "2024-02-26 05:58:53",
+    "Temperature_C": 15.8087544615,
+    "Humidity_pct": 34.9131918685,
+    "Precipitation_mm": 0.7383846206,
+    "Wind_Speed_kmh": 14.9248727699
+  },
+  {
+    "Location": "San Diego",
+    "Date_Time": "2024-03-10 06:11:19",
+    "Temperature_C": 18.522540618,
+    "Humidity_pct": 82.7532157871,
+    "Precipitation_mm": 4.0547859168,
+    "Wind_Speed_kmh": 1.9625163298
+  },
+  {
+    "Location": "Phoenix",
+    "Date_Time": "2024-03-15 01:15:24",
+    "Temperature_C": -6.0956293165,
+    "Humidity_pct": 54.0868574198,
+    "Precipitation_mm": 1.5913490709,
+    "Wind_Speed_kmh": 2.9851991426
+  },
+  {
+    "Location": "Houston",
+    "Date_Time": "2024-02-17 09:34:47",
+    "Temperature_C": 16.9416468622,
+    "Humidity_pct": 52.7553524735,
+    "Precipitation_mm": 5.8134878239,
+    "Wind_Speed_kmh": 11.8028679473
+  },
+  {
+    "Location": "Chicago",
+    "Date_Time": "2024-04-10 21:27:42",
+    "Temperature_C": 2.6894312071,
+    "Humidity_pct": 46.1896938956,
+    "Precipitation_mm": 3.3704439064,
+    "Wind_Speed_kmh": 10.9634223455
+  }
+]

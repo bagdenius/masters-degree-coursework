@@ -1,0 +1,30 @@
+{
+  "renderTime": {
+    "firstPaint": 30.4,
+    "afterAnimations": 1951.0
+  },
+  "fps": 21.47,
+  "domNodes": 173.1,
+  "memory": {
+    "jsHeapSizeLimit": 4294705152,
+    "totalJSHeapSize": 671871241.89,
+    "usedJSHeapSize": 616086684.45
+  },
+  "jitter": {
+    "avgDelta": 57.91,
+    "jitterAvg": 49.32,
+    "jitterStdDev": 63.06,
+    "jankPercent": 49.66
+  },
+  "eventLoopLag": {
+    "avg": 96.41,
+    "min": 0,
+    "max": 240.4
+  },
+  "hoverLatency": {
+    "last": 68.74,
+    "avg": 83,
+    "min": 5.7,
+    "max": 238.9
+  }
+}

@@ -1,0 +1,90 @@
+<style>
+  .adapt-table {
+    border-collapse: collapse;
+    width: 100%;
+    font-family: 'Times New Roman', serif;
+    font-size: 13px;
+  }
+
+  .adapt-table caption {
+    caption-side: top;
+    text-align: left;
+    font-weight: bold;
+    margin-bottom: 6px;
+  }
+
+  .adapt-table th,
+  .adapt-table td {
+    border: 1px solid #999;
+    padding: 6px 8px;
+    vertical-align: top;
+  }
+
+  .adapt-table thead th {
+    background-color: #f0f0f0;
+    text-align: center;
+  }
+
+  .adapt-table tbody tr:nth-child(even) {
+    background-color: #fafafa;
+  }
+
+  .adapt-table tbody th {
+    text-align: left;
+  }
+</style>
+<table class="adapt-table">
+  <caption>
+    Табл. 4.1 – Приклад агрегованих метрик продуктивності для однієї
+    конфігурації
+  </caption>
+  <thead>
+    <tr>
+      <th>Параметр</th>
+      <th>Значення</th>
+      <th>Коментар</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Бібліотека</td>
+      <td>Recharts</td>
+      <td>Лінійний графік <code>temperature over time</code>.</td>
+    </tr>
+    <tr>
+      <td>Набір даних</td>
+      <td>weather</td>
+      <td>Синтетичні погодні дані.</td>
+    </tr>
+    <tr>
+      <td>Розмір вибірки</td>
+      <td>1000 записів</td>
+      <td><code>DATASET_SIZE = "1000"</code>.</td>
+    </tr>
+    <tr>
+      <td>Середній FPS</td>
+      <td>99,66 кадр/с</td>
+      <td>Усереднено за 100 000 семплів.</td>
+    </tr>
+    <tr>
+      <td>Середня кількість DOM-вузлів</td>
+      <td>332,96</td>
+      <td>Коливання між 330 та 338.</td>
+    </tr>
+    <tr>
+      <td>Використання пам’яті (usedJSHeapSize)</td>
+      <td>≈&nbsp;35&nbsp;МБ<br />(35&nbsp;147&nbsp;195,81 байт)</td>
+      <td>Усереднене значення за 100000 семплів.</td>
+    </tr>
+    <tr>
+      <td>Event loop lag (avg / min / max)</td>
+      <td>13,69 / 0 / 114,6&nbsp;мс</td>
+      <td>Пікові значення спостерігались на фазі стартових анімацій.</td>
+    </tr>
+    <tr>
+      <td>Hover latency (avg / min / max)</td>
+      <td>24,44 / 5,4 / 71,9&nbsp;мс</td>
+      <td>Затримка оновлення tooltip’ів при наведенні курсора.</td>
+    </tr>
+  </tbody>
+</table>

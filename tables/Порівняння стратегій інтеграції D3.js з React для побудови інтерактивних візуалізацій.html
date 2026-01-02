@@ -1,0 +1,158 @@
+<table style="border-collapse: collapse; width: 100%; font-size: 12pt">
+  <caption style="caption-side: bottom; text-align: left; padding-top: 4px">
+    <b>Таблиця 1.10 – Порівняння стратегій інтеграції D3 з React</b>
+  </caption>
+  <thead>
+    <tr>
+      <th
+        style="
+          border: 1px solid #444;
+          padding: 6px;
+          background: #f0f0f0;
+          text-align: left;
+          width: 13%;
+        "
+      >
+        Стратегія
+      </th>
+      <th
+        style="
+          border: 1px solid #444;
+          padding: 6px;
+          background: #f0f0f0;
+          text-align: left;
+          width: 20%;
+        "
+      >
+        Короткий опис
+      </th>
+      <th
+        style="
+          border: 1px solid #444;
+          padding: 6px;
+          background: #f0f0f0;
+          text-align: left;
+          width: 27%;
+        "
+      >
+        Переваги
+      </th>
+      <th
+        style="
+          border: 1px solid #444;
+          padding: 6px;
+          background: #f0f0f0;
+          text-align: left;
+          width: 25%;
+        "
+      >
+        Недоліки / ризики
+      </th>
+      <th
+        style="
+          border: 1px solid #444;
+          padding: 6px;
+          background: #f0f0f0;
+          text-align: left;
+          width: 15%;
+        "
+      >
+        Доцільність використання
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+    <!-- Стратегія 1 -->
+    <tr>
+      <td style="border: 1px solid #444; padding: 6px">
+        1. React керує DOM,<br />
+        D3 – тільки обчислення
+      </td>
+      <td style="border: 1px solid #444; padding: 6px">
+        Весь SVG/DOM описується у JSX, React повністю керує деревом елементів, а
+        D3 використовується лише для розрахунку масштабів, осей, позицій точок
+        тощо.
+      </td>
+      <td style="border: 1px solid #444; padding: 6px">
+        • Повна сумісність з філософією React (віртуальний DOM, декларативний
+        підхід).<br />
+        • Легше розуміти та тестувати код, усі елементи видно в JSX.<br />
+        • Просте підключення хуків (useState, useEffect, useMemo) до логіки
+        візуалізації.
+      </td>
+      <td style="border: 1px solid #444; padding: 6px">
+        • Менш зручно реалізовувати складні переходи та анімації, характерні для
+        «класичного» D3.<br />
+        • При дуже великій кількості елементів зростає навантаження на
+        React-ререндери та віртуальний DOM.
+      </td>
+      <td style="border: 1px solid #444; padding: 6px">
+        Простi та середньої складності SVG-графіки, де важливі прозорість коду,
+        сумісність із React і контроль над структурою DOM.
+      </td>
+    </tr>
+
+    <!-- Стратегія 2 -->
+    <tr style="background: #fafafa">
+      <td style="border: 1px solid #444; padding: 6px">
+        2. D3 керує DOM<br />
+        всередині контейнера
+      </td>
+      <td style="border: 1px solid #444; padding: 6px">
+        React створює лише контейнер (&lt;svg&gt; чи &lt;canvas&gt;) і передає
+        ref та дані, а всередині useEffect D3 самостійно керує елементами
+        (select, enter/update/exit, transitions).
+      </td>
+      <td style="border: 1px solid #444; padding: 6px">
+        • Використання «повної сили» D3: усі його анімації, переходи,
+        розкладки.<br />
+        • Менший тиск на React-ререндери, оскільки DOM усередині контейнера
+        контролює D3.<br />
+        • Зручно для складних та анімованих діаграм, які вже реалізовано на
+        чистому D3.
+      </td>
+      <td style="border: 1px solid #444; padding: 6px">
+        • З’являється «двоє господарів» для DOM: React + D3, потрібна чітка
+        дисципліна, щоб не конфліктувати.<br />
+        • Стає складніше відслідковувати стан в одному місці, частина логіки
+        «живе» у D3-скриптах.<br />
+        • Тестування та підтримка можуть бути ускладнені.
+      </td>
+      <td style="border: 1px solid #444; padding: 6px">
+        Складні D3-візуалізації, які вже існують або потребують нестандартної
+        анімації та глибокого контролю над DOM.
+      </td>
+    </tr>
+
+    <!-- Стратегія 3 -->
+    <tr>
+      <td style="border: 1px solid #444; padding: 6px">
+        3. Гібридний підхід<br />
+        (React + D3 ділять сцену)
+      </td>
+      <td style="border: 1px solid #444; padding: 6px">
+        Частина елементів (контейнери, базові шари SVG, UI-контролі) залишається
+        під контролем React, а окремі шари/групи елементів віддаються D3 для
+        малювання та анімації.
+      </td>
+      <td style="border: 1px solid #444; padding: 6px">
+        • Можна поєднати зручний компонентний підхід React із потужними
+        візуальними можливостями D3.<br />
+        • Гнучкість: React відповідає за структуру та керування станом, D3 – за
+        «важку» графіку та анімації.<br />
+        • Дозволяє поступово мігрувати код між підходами.
+      </td>
+      <td style="border: 1px solid #444; padding: 6px">
+        • Потрібно чітко розмежувати, хто за що відповідає (які елементи не
+        можна чіпати з React, а які – з D3).<br />
+        • Зростає складність архітектури, важливо добре документувати
+        рішення.<br />
+        • Вищий поріг входу для нових розробників у проєкті.
+      </td>
+      <td style="border: 1px solid #444; padding: 6px">
+        Просунуті дашборди й аналітичні інструменти, де потрібні і зручні
+        React-компоненти, і потужні D3-ефекти в окремих частинах графіка.
+      </td>
+    </tr>
+  </tbody>
+</table>

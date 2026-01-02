@@ -1,0 +1,136 @@
+<style>
+  .adapt-table {
+    border-collapse: collapse;
+    width: 100%;
+    font-family: 'Times New Roman', serif;
+    font-size: 13px;
+  }
+
+  .adapt-table caption {
+    caption-side: top;
+    text-align: left;
+    font-weight: bold;
+    margin-bottom: 6px;
+  }
+
+  .adapt-table th,
+  .adapt-table td {
+    border: 1px solid #999;
+    padding: 6px 8px;
+    vertical-align: top;
+  }
+
+  .adapt-table thead th {
+    background-color: #f0f0f0;
+    text-align: center;
+  }
+
+  .adapt-table tbody tr:nth-child(even) {
+    background-color: #fafafa;
+  }
+
+  .adapt-table tbody th {
+    text-align: left;
+  }
+</style>
+
+<table class="adapt-table">
+  <caption>
+    Табл. 1.19 – Основні архітектурні шари програмного засобу та їх
+    відповідальність
+  </caption>
+  <thead>
+    <tr>
+      <th>Архітектурний шар</th>
+      <th>Основні задачі</th>
+      <th>Приклади модулів / файлів</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Шар інтерфейсу (UI / presentation)</td>
+      <td>
+        Формування загального компонування інтерфейсу;<br />
+        організація сторінок Playground / Compare та навігації між ними;<br />
+        відображення панелі керування (вибір бібліотеки, типу графіка, датасету,
+        розміру вибірки);<br />
+        забезпечення адаптивного layout’у та базового візуального оформлення.
+      </td>
+      <td>
+        <code>App.jsx</code>, <code>main.jsx</code>;<br />
+        <code>src/pages/PlaygroundPage.jsx</code>,
+        <code>src/pages/ComparePage.jsx</code>;<br />
+        <code>src/config/chartOptions.js</code>;<br />
+        <code>main.css</code> та допоміжні UI-компоненти.
+      </td>
+    </tr>
+    <tr>
+      <td>Шар візуалізації (charts layer)</td>
+      <td>
+        Побудова діаграм на основі різних бібліотек (Recharts, Nivo, D3);<br />
+        реалізація адаптерів під конкретні типи графіків і датасетів;<br />
+        уніфікація інтерфейсу компонентів візуалізації для роботи з єдиною
+        конфігурацією.
+      </td>
+      <td>
+        Каталог <code>src/charts/</code>;<br />
+        <code>src/charts/recharts/*</code>, <code>src/charts/nivo/*</code>,
+        <code>src/charts/d3/*</code>;<br />
+        реєстри графіків <code>recharts/index.js</code>,
+        <code>nivo/index.js</code>, <code>d3/index.js</code>;<br />
+        допоміжні компоненти: <code>AutoSizer.jsx</code>,
+        <code>CustomTooltip.jsx</code>,<br />
+        <code>CustomScatterPoint.jsx</code>,
+        <code>CustomBarShape.jsx</code>,<br />
+        <code>ScatterAnimationWatcher.jsx</code>,
+        <code>NivoTooltip.jsx</code>,<br />
+        <code>animatedLinesLayer.jsx</code>,
+        <code>animatedPointsLayer.jsx</code>.
+      </td>
+    </tr>
+    <tr>
+      <td>Шар даних (data layer)</td>
+      <td>
+        Зберігання вихідних датасетів у форматах CSV/JSON;<br />
+        вибір датасету та розміру вибірки за конфігурацією користувача;<br />
+        трансформація сирих даних у стандартизований формат для графіків;<br />
+        централізація довідникової інформації про датасети.
+      </td>
+      <td>
+        Каталог <code>src/data/</code> (CSV та JSON-файли);<br />
+        <code>src/lib/useDataset.js</code>,
+        <code>src/lib/dataCatalog.js</code>;<br />
+        утиліти перетворення: <code>utils/weatherTransforms.js</code>,<br />
+        <code>utils/taxiTransforms.js</code>,
+        <code>utils/axisLabelMapping.js</code>,<br />
+        <code>utils/curveMap.js</code>, <code>utils/helpers.js</code>,<br />
+        <code>utils/tooltip.js</code>, <code>utils/useContainerWidth.jsx</code>.
+      </td>
+    </tr>
+    <tr>
+      <td>Шар діагностики продуктивності (diagnostics layer)</td>
+      <td>
+        Вимірювання технічних метрик для графіків (FPS, кількість DOM-вузлів,<br />
+        затримка взаємодії, використання пам’яті, час рендерингу, джитер
+        анімації);<br />
+        збирання та агрегування результатів вимірювань;<br />
+        відображення метрик на панелі PerformanceHUD та передача їх іншим
+        компонентам.
+      </td>
+      <td>
+        <code>src/components/PerformanceHUD.jsx</code>;<br />
+        <code>src/utils/performance/meters/</code>: <code>fpsMeter.js</code>,
+        <code>domNodesMeter.js</code>,<br />
+        <code>hoverLatencyMeter.js</code>,
+        <code>eventLoopLagMeter.js</code>,<br />
+        <code>memoryUsageMeter.js</code>, <code>renderTimeMeter.js</code>,<br />
+        <code>animationJitterMeter.js</code>;<br />
+        <code>src/utils/performance/stores/</code>:
+        <code>performanceStore.js</code>,<br />
+        <code>renderTimeStore.js</code>,
+        <code>hoverLatencyStore.js</code>;<br />
+        <code>src/utils/performance/useChartDiagnostics.js</code>.
+      </td>
+    </tr>
+  </tbody>
+</table>

@@ -1,0 +1,702 @@
+[
+  {
+    "passenger_count": 1,
+    "trip_distance": 3.7,
+    "payment_type": "Card",
+    "fare_amount": 24.0,
+    "duration": 27.95
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 2.77,
+    "payment_type": "Card",
+    "fare_amount": 18.4,
+    "duration": 19.2
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 3.3,
+    "payment_type": "Card",
+    "fare_amount": 22.6,
+    "duration": 27.3833333333
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 0.3,
+    "payment_type": "Cash",
+    "fare_amount": 5.1,
+    "duration": 2.55
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 0.83,
+    "payment_type": "Card",
+    "fare_amount": 7.2,
+    "duration": 5.25
+  },
+  {
+    "passenger_count": 5,
+    "trip_distance": 3.96,
+    "payment_type": "Cash",
+    "fare_amount": 21.2,
+    "duration": 19.95
+  },
+  {
+    "passenger_count": 2,
+    "trip_distance": 0.66,
+    "payment_type": "Card",
+    "fare_amount": 6.5,
+    "duration": 4.15
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 0.9,
+    "payment_type": "Card",
+    "fare_amount": 9.3,
+    "duration": 9.3
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 0.84,
+    "payment_type": "Card",
+    "fare_amount": 7.9,
+    "duration": 6.3333333333
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 1.4,
+    "payment_type": "Card",
+    "fare_amount": 11.4,
+    "duration": 10.25
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 1.9,
+    "payment_type": "Card",
+    "fare_amount": 21.9,
+    "duration": 25.7333333333
+  },
+  {
+    "passenger_count": 2,
+    "trip_distance": 0.7,
+    "payment_type": "Card",
+    "fare_amount": 7.2,
+    "duration": 7.1333333333
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 3.47,
+    "payment_type": "Card",
+    "fare_amount": 17.0,
+    "duration": 10.8666666667
+  },
+  {
+    "passenger_count": 2,
+    "trip_distance": 1.46,
+    "payment_type": "Card",
+    "fare_amount": 9.3,
+    "duration": 6.7166666667
+  },
+  {
+    "passenger_count": 5,
+    "trip_distance": 0.86,
+    "payment_type": "Cash",
+    "fare_amount": 5.8,
+    "duration": 2.0833333333
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 1.83,
+    "payment_type": "Cash",
+    "fare_amount": 10.0,
+    "duration": 6.3
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 1.41,
+    "payment_type": "Card",
+    "fare_amount": 9.3,
+    "duration": 7.45
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 1.29,
+    "payment_type": "Card",
+    "fare_amount": 10.0,
+    "duration": 7.6833333333
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 2.26,
+    "payment_type": "Card",
+    "fare_amount": 19.1,
+    "duration": 21.1166666667
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 1.73,
+    "payment_type": "Card",
+    "fare_amount": 17.0,
+    "duration": 18.1666666667
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 1.72,
+    "payment_type": "Card",
+    "fare_amount": 10.7,
+    "duration": 8.0333333333
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 2.13,
+    "payment_type": "Card",
+    "fare_amount": 14.2,
+    "duration": 12.35
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 2.7,
+    "payment_type": "Card",
+    "fare_amount": 19.8,
+    "duration": 20.8666666667
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 2.3,
+    "payment_type": "Card",
+    "fare_amount": 14.9,
+    "duration": 14.7166666667
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 1.47,
+    "payment_type": "Card",
+    "fare_amount": 12.8,
+    "duration": 12.4333333333
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 4.97,
+    "payment_type": "Card",
+    "fare_amount": 22.6,
+    "duration": 15.4333333333
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 1.7,
+    "payment_type": "Card",
+    "fare_amount": 10.0,
+    "duration": 9.9166666667
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 3.65,
+    "payment_type": "Card",
+    "fare_amount": 21.2,
+    "duration": 20.0166666667
+  },
+  {
+    "passenger_count": 2,
+    "trip_distance": 0.37,
+    "payment_type": "Cash",
+    "fare_amount": 4.4,
+    "duration": 2.3333333333
+  },
+  {
+    "passenger_count": 2,
+    "trip_distance": 1.16,
+    "payment_type": "Card",
+    "fare_amount": 12.1,
+    "duration": 12.1833333333
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 1.39,
+    "payment_type": "Card",
+    "fare_amount": 9.3,
+    "duration": 8.0333333333
+  },
+  {
+    "passenger_count": 2,
+    "trip_distance": 1.48,
+    "payment_type": "Card",
+    "fare_amount": 9.3,
+    "duration": 6.9666666667
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 2.1,
+    "payment_type": "Card",
+    "fare_amount": 14.2,
+    "duration": 18.05
+  },
+  {
+    "passenger_count": 2,
+    "trip_distance": 1.1,
+    "payment_type": "Card",
+    "fare_amount": 8.6,
+    "duration": 6.2166666667
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 1.37,
+    "payment_type": "Cash",
+    "fare_amount": 14.9,
+    "duration": 17.0166666667
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 1.87,
+    "payment_type": "Card",
+    "fare_amount": 10.0,
+    "duration": 6.15
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 1.96,
+    "payment_type": "Cash",
+    "fare_amount": 12.1,
+    "duration": 10.5833333333
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 0.59,
+    "payment_type": "Card",
+    "fare_amount": 5.8,
+    "duration": 3.55
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 1.6,
+    "payment_type": "Card",
+    "fare_amount": 10.0,
+    "duration": 8.0333333333
+  },
+  {
+    "passenger_count": 2,
+    "trip_distance": 2.36,
+    "payment_type": "Card",
+    "fare_amount": 17.7,
+    "duration": 18.4333333333
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 4.18,
+    "payment_type": "Card",
+    "fare_amount": 20.5,
+    "duration": 13.0
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 1.1,
+    "payment_type": "Card",
+    "fare_amount": 6.5,
+    "duration": 3.2666666667
+  },
+  {
+    "passenger_count": 2,
+    "trip_distance": 1.7,
+    "payment_type": "Cash",
+    "fare_amount": 12.1,
+    "duration": 13.9166666667
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 1.14,
+    "payment_type": "Cash",
+    "fare_amount": 8.6,
+    "duration": 6.9
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 1.6,
+    "payment_type": "Card",
+    "fare_amount": 11.4,
+    "duration": 10.25
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 1.4,
+    "payment_type": "Card",
+    "fare_amount": 12.1,
+    "duration": 12.2
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 1.62,
+    "payment_type": "Card",
+    "fare_amount": 15.6,
+    "duration": 17.8
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 1.13,
+    "payment_type": "Cash",
+    "fare_amount": 9.3,
+    "duration": 7.85
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 3.36,
+    "payment_type": "Card",
+    "fare_amount": 22.6,
+    "duration": 22.7833333333
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 1.27,
+    "payment_type": "Cash",
+    "fare_amount": 10.7,
+    "duration": 10.3
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 1.7,
+    "payment_type": "Card",
+    "fare_amount": 12.8,
+    "duration": 15.7166666667
+  },
+  {
+    "passenger_count": 3,
+    "trip_distance": 2.42,
+    "payment_type": "Card",
+    "fare_amount": 17.7,
+    "duration": 18.6666666667
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 1.74,
+    "payment_type": "Card",
+    "fare_amount": 14.2,
+    "duration": 13.3
+  },
+  {
+    "passenger_count": 2,
+    "trip_distance": 2.74,
+    "payment_type": "Card",
+    "fare_amount": 19.8,
+    "duration": 21.0333333333
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 2.72,
+    "payment_type": "Card",
+    "fare_amount": 19.1,
+    "duration": 20.05
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 1.32,
+    "payment_type": "Card",
+    "fare_amount": 10.0,
+    "duration": 8.0166666667
+  },
+  {
+    "passenger_count": 4,
+    "trip_distance": 0.59,
+    "payment_type": "Card",
+    "fare_amount": 19.1,
+    "duration": 23.3333333333
+  },
+  {
+    "passenger_count": 2,
+    "trip_distance": 0.5,
+    "payment_type": "Card",
+    "fare_amount": 5.8,
+    "duration": 4.45
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 1.1,
+    "payment_type": "Card",
+    "fare_amount": 8.6,
+    "duration": 8.65
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 1.6,
+    "payment_type": "Card",
+    "fare_amount": 15.6,
+    "duration": 18.9666666667
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 1.31,
+    "payment_type": "Card",
+    "fare_amount": 10.7,
+    "duration": 10.1833333333
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 2.73,
+    "payment_type": "Cash",
+    "fare_amount": 14.9,
+    "duration": 10.6
+  },
+  {
+    "passenger_count": 2,
+    "trip_distance": 1.85,
+    "payment_type": "Card",
+    "fare_amount": 19.1,
+    "duration": 20.9333333333
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 1.77,
+    "payment_type": "Card",
+    "fare_amount": 11.4,
+    "duration": 9.3333333333
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 2.65,
+    "payment_type": "Card",
+    "fare_amount": 19.8,
+    "duration": 20.3166666667
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 1.01,
+    "payment_type": "Card",
+    "fare_amount": 9.3,
+    "duration": 9.2666666667
+  },
+  {
+    "passenger_count": 2,
+    "trip_distance": 1.73,
+    "payment_type": "Card",
+    "fare_amount": 14.9,
+    "duration": 15.5833333333
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 2.2,
+    "payment_type": "Card",
+    "fare_amount": 14.9,
+    "duration": 14.5166666667
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 2.15,
+    "payment_type": "Card",
+    "fare_amount": 15.6,
+    "duration": 16.1833333333
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 0.38,
+    "payment_type": "Card",
+    "fare_amount": 6.5,
+    "duration": 5.2666666667
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 1.17,
+    "payment_type": "Cash",
+    "fare_amount": 12.1,
+    "duration": 12.9
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 2.51,
+    "payment_type": "Card",
+    "fare_amount": 14.9,
+    "duration": 14.0333333333
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 1.9,
+    "payment_type": "Card",
+    "fare_amount": 13.5,
+    "duration": 12.65
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 1.1,
+    "payment_type": "Card",
+    "fare_amount": 10.7,
+    "duration": 10.4666666667
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 1.2,
+    "payment_type": "Card",
+    "fare_amount": 12.8,
+    "duration": 13.7666666667
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 1.46,
+    "payment_type": "Card",
+    "fare_amount": 21.2,
+    "duration": 24.9166666667
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 2.61,
+    "payment_type": "Card",
+    "fare_amount": 15.6,
+    "duration": 13.45
+  },
+  {
+    "passenger_count": 2,
+    "trip_distance": 2.07,
+    "payment_type": "Card",
+    "fare_amount": 11.4,
+    "duration": 8.7833333333
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 1.3,
+    "payment_type": "Card",
+    "fare_amount": 9.3,
+    "duration": 9.1
+  },
+  {
+    "passenger_count": 3,
+    "trip_distance": 2.9,
+    "payment_type": "Cash",
+    "fare_amount": 17.0,
+    "duration": 15.6333333333
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 0.48,
+    "payment_type": "Card",
+    "fare_amount": 5.1,
+    "duration": 2.5166666667
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 2.15,
+    "payment_type": "Card",
+    "fare_amount": 14.9,
+    "duration": 14.1333333333
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 2.15,
+    "payment_type": "Card",
+    "fare_amount": 13.5,
+    "duration": 11.2333333333
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 2.22,
+    "payment_type": "Cash",
+    "fare_amount": 15.6,
+    "duration": 16.0666666667
+  },
+  {
+    "passenger_count": 2,
+    "trip_distance": 1.3,
+    "payment_type": "Card",
+    "fare_amount": 12.8,
+    "duration": 13.3
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 0.5,
+    "payment_type": "Card",
+    "fare_amount": 4.4,
+    "duration": 2.3333333333
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 0.59,
+    "payment_type": "Card",
+    "fare_amount": 7.2,
+    "duration": 5.8666666667
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 2.07,
+    "payment_type": "Card",
+    "fare_amount": 14.9,
+    "duration": 13.8333333333
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 3.9,
+    "payment_type": "Card",
+    "fare_amount": 20.5,
+    "duration": 18.5833333333
+  },
+  {
+    "passenger_count": 2,
+    "trip_distance": 2.56,
+    "payment_type": "Card",
+    "fare_amount": 21.2,
+    "duration": 23.0666666667
+  },
+  {
+    "passenger_count": 3,
+    "trip_distance": 0.46,
+    "payment_type": "Card",
+    "fare_amount": 5.1,
+    "duration": 2.7166666667
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 0.58,
+    "payment_type": "Cash",
+    "fare_amount": 6.5,
+    "duration": 4.5833333333
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 1.5,
+    "payment_type": "Card",
+    "fare_amount": 14.2,
+    "duration": 14.1666666667
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 0.65,
+    "payment_type": "Card",
+    "fare_amount": 6.5,
+    "duration": 5.25
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 1.51,
+    "payment_type": "Card",
+    "fare_amount": 10.0,
+    "duration": 7.6
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 3.3,
+    "payment_type": "Card",
+    "fare_amount": 14.9,
+    "duration": 10.2333333333
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 2.68,
+    "payment_type": "Card",
+    "fare_amount": 17.0,
+    "duration": 16.25
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 3.63,
+    "payment_type": "Card",
+    "fare_amount": 17.7,
+    "duration": 13.0833333333
+  },
+  {
+    "passenger_count": 1,
+    "trip_distance": 1.8,
+    "payment_type": "Card",
+    "fare_amount": 10.7,
+    "duration": 9.6666666667
+  },
+  {
+    "passenger_count": 2,
+    "trip_distance": 0.86,
+    "payment_type": "Card",
+    "fare_amount": 7.9,
+    "duration": 6.4333333333
+  }
+]

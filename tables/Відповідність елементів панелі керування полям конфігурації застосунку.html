@@ -1,0 +1,149 @@
+<style>
+  .adapt-table {
+    border-collapse: collapse;
+    width: 100%;
+    font-family: 'Times New Roman', serif;
+    font-size: 13px;
+  }
+
+  .adapt-table caption {
+    caption-side: top;
+    text-align: left;
+    font-weight: bold;
+    margin-bottom: 6px;
+  }
+
+  .adapt-table th,
+  .adapt-table td {
+    border: 1px solid #999;
+    padding: 6px 8px;
+    vertical-align: top;
+  }
+
+  .adapt-table thead th {
+    background-color: #f0f0f0;
+    text-align: center;
+  }
+
+  .adapt-table tbody tr:nth-child(even) {
+    background-color: #fafafa;
+  }
+
+  .adapt-table tbody th {
+    text-align: left;
+  }
+</style>
+
+<table class="adapt-table">
+  <caption>
+    Табл. 1.21 – Відповідність елементів панелі керування полям конфігурації
+    застосунку
+  </caption>
+  <thead>
+    <tr>
+      <th>Елемент панелі керування</th>
+      <th>Опис / призначення</th>
+      <th>Відповідне поле(я) конфігурації</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Вибір набору даних</td>
+      <td>
+        Дозволяє обрати тип датасету, з яким буде працювати застосунок
+        (наприклад, погодні дані <code>weather</code>, дані поїздок таксі
+        <code>taxi</code> тощо).
+      </td>
+      <td>
+        <code>config.datasetKind</code>
+      </td>
+    </tr>
+    <tr>
+      <td>Розмір вибірки</td>
+      <td>
+        Визначає кількість записів із вибраного датасету, що будуть використані
+        для побудови діаграм (наприклад, 100, 1000, 10000 записів).<br />
+        У режимі Compare може бути обрано кілька розмірів одночасно.
+      </td>
+      <td>
+        Для Playground: <code>config.datasetSize</code><br />
+        Для Compare: <code>config.datasetSizes</code>
+      </td>
+    </tr>
+    <tr>
+      <td>Тип графіка</td>
+      <td>
+        Обирає базовий тип діаграми для візуалізації даних (лінійний графік,
+        стовпчикова діаграма, точкова діаграма тощо).
+      </td>
+      <td>
+        <code>config.chartType</code>
+      </td>
+    </tr>
+    <tr>
+      <td>Підтип графіка / показник</td>
+      <td>
+        Уточнює, який саме показник виводиться на графіку для обраного датасету
+        (наприклад, температура, опади, відстань, вартість поїздки тощо).
+      </td>
+      <td>
+        <code>config.chartSubType</code>
+      </td>
+    </tr>
+    <tr>
+      <td>Вибір бібліотеки візуалізації</td>
+      <td>
+        Дозволяє обрати одну або кілька бібліотек для побудови графіків
+        (Recharts, Nivo, D3).<br />
+        У режимі Playground зазвичай обирається одна бібліотека, у режимі
+        Compare – кілька бібліотек для паралельного порівняння.
+      </td>
+      <td>
+        Для Playground: <code>config.library</code><br />
+        Для Compare: <code>config.libraries</code>
+      </td>
+    </tr>
+    <tr>
+      <td>Налаштування метрик діагностики</td>
+      <td>
+        Група перемикачів (checkbox’ів), які визначають, які метрики
+        продуктивності будуть вимірюватися та відображатися (FPS, кількість
+        DOM-вузлів, затримка hover, використання пам’яті, час рендерингу,
+        завантаження event loop тощо).
+      </td>
+      <td>
+        Об’єкт конфігурації діагностики<br />
+        <code>diagnosticsConfig</code>, наприклад:<br />
+        <code>{ fps: true, domNodes: true, hoverLatency: false, ... }</code>
+      </td>
+    </tr>
+    <tr>
+      <td>Налаштування вигляду (тема / палітра кольорів)</td>
+      <td>
+        Додаткові опції, що впливають на зовнішній вигляд діаграм та інтерфейсу
+        (світла/темна тема, вибір палітри кольорів, інтенсивність анімацій
+        тощо), не змінюючи при цьому структуру даних.
+      </td>
+      <td>
+        Поля на кшталт<br />
+        <code>config.uiTheme</code>, <code>config.colorScheme</code>,<br />
+        <code>config.animationsEnabled</code> (конкретні назви можуть
+        відрізнятися у реалізації).
+      </td>
+    </tr>
+    <tr>
+      <td>Додаткові опції візуалізації</td>
+      <td>
+        Перемикачі, що керують другорядними параметрами діаграм: відображення /
+        приховування grid, легенди, підписів осей, увімкнення / вимкнення
+        анімацій тощо.
+      </td>
+      <td>
+        Поля конфігурації графіка, наприклад:<br />
+        <code>config.showGrid</code>, <code>config.showLegend</code>,<br />
+        <code>config.showAxisLabels</code>,
+        <code>config.enableAnimations</code>.
+      </td>
+    </tr>
+  </tbody>
+</table>

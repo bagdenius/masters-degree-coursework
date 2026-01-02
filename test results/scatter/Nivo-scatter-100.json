@@ -1,0 +1,26 @@
+{
+  "fps": 118.8,
+  "domNodes": 297.44,
+  "memory": {
+    "jsHeapSizeLimit": 4294705152,
+    "totalJSHeapSize": 105925785.92,
+    "usedJSHeapSize": 46265437.16
+  },
+  "jitter": {
+    "avgDelta": 15.22,
+    "jitterAvg": 15.25,
+    "jitterStdDev": 18.03,
+    "jankPercent": 0.5
+  },
+  "eventLoopLag": {
+    "avg": 7.8,
+    "min": 0,
+    "max": 15.1
+  },
+  "hoverLatency": {
+    "last": 9.76,
+    "avg": 11.32,
+    "min": 3.4,
+    "max": 23.5
+  }
+}

@@ -1,0 +1,128 @@
+<style>
+  .adapt-table {
+    border-collapse: collapse;
+    width: 100%;
+    font-family: 'Times New Roman', serif;
+    font-size: 13px;
+  }
+
+  .adapt-table caption {
+    caption-side: top;
+    text-align: left;
+    font-weight: bold;
+    margin-bottom: 6px;
+  }
+
+  .adapt-table th,
+  .adapt-table td {
+    border: 1px solid #999;
+    padding: 6px 8px;
+    vertical-align: top;
+  }
+
+  .adapt-table thead th {
+    background-color: #f0f0f0;
+    text-align: center;
+  }
+
+  .adapt-table tbody tr:nth-child(even) {
+    background-color: #fafafa;
+  }
+
+  .adapt-table tbody th {
+    text-align: left;
+  }
+</style>
+
+<table class="adapt-table">
+  <caption>
+    Табл. 1.13 – Компоненти Nivo та режими рендерингу
+  </caption>
+  <thead>
+    <tr>
+      <th>Група діаграм</th>
+      <th>SVG-компоненти (Responsive*)</th>
+      <th>Canvas-компоненти</th>
+      <th>HTML-варіанти</th>
+      <th>Коментар щодо SSR / HTTP API</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Лінійні та площинні діаграми</th>
+      <td>ResponsiveLine, ResponsiveAreaBump тощо</td>
+      <td>LineCanvas, AreaBumpCanvas (для великих наборів даних)</td>
+      <td>Немає прямого HTML-аналогу; tooltip рендериться як HTML</td>
+      <td>
+        SVG-варіанти можуть рендеритись на сервері; HTTP API дозволяє генерувати
+        зображення графіків
+      </td>
+    </tr>
+    <tr>
+      <th>Стовпчикові діаграми та гістограми</th>
+      <td>ResponsiveBar, ResponsiveStream, ResponsiveGroupedBar*</td>
+      <td>BarCanvas, StreamCanvas</td>
+      <td>Окремі HTML-компоненти для специфічних кейсів (напр., WaffleHtml)</td>
+      <td>
+        SVG-компоненти підтримують SSR; Canvas-варіанти використовуються для
+        клієнтського рендерингу важких графіків
+      </td>
+    </tr>
+    <tr>
+      <th>Кругові та радіальні діаграми</th>
+      <td>
+        ResponsivePie, ResponsiveRadar, ResponsiveChord, ResponsiveSunburst
+      </td>
+      <td>
+        Canvas-варіанти доступні не для всіх типів (зазвичай для
+        найнавантаженіших)
+      </td>
+      <td>Переважно SVG; можливі HTML-оверлеї для підписів/tooltip</td>
+      <td>
+        SSR доцільний для статичних знімків (звітів, PDF); для сильно
+        інтерактивних графіків використовується клієнтський рендеринг
+      </td>
+    </tr>
+    <tr>
+      <th>Точкові та розсіювальні графіки</th>
+      <td>ResponsiveScatterPlot, ResponsiveSwarmPlot</td>
+      <td>
+        ScatterPlotCanvas, SwarmPlotCanvas (оптимізовані під тисячі точок)
+      </td>
+      <td>
+        HTML-аналоги відсутні; інтерактивність реалізується через SVG/Canvas +
+        HTML-tooltip
+      </td>
+      <td>
+        Для SSR частіше використовують SVG-варіанти; Canvas-версії застосовують
+        у клієнті для «важких» датасетів
+      </td>
+    </tr>
+    <tr>
+      <th>Теплові карти, календарі, матричні діаграми</th>
+      <td>ResponsiveHeatMap, ResponsiveCalendar</td>
+      <td>HeatMapCanvas, CalendarCanvas (масштабовані для великих матриць)</td>
+      <td>Можливі HTML-реалізації для окремих типів (напр., WaffleHtml)</td>
+      <td>
+        SVG-варіанти зручні для SSR; Canvas-версії застосовуються для
+        інтерактивної роботи з щільними матрицями
+      </td>
+    </tr>
+    <tr>
+      <th>Географічні, мережеві та поточкові структури</th>
+      <td>
+        ResponsiveChoropleth, ResponsiveSankey, ResponsiveNetwork,
+        ResponsiveChord
+      </td>
+      <td>Canvas-варіанти доступні частково (залежно від типу діаграми)</td>
+      <td>
+        HTML-режим використовується переважно для оверлеїв, а не як основний
+        рендеринг
+      </td>
+      <td>
+        HTTP API дозволяє генерувати статичні зображення складних діаграм для
+        емейл-розсилок та звітів
+      </td>
+    </tr>
+  </tbody>
+</table>

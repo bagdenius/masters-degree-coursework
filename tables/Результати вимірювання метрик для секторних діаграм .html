@@ -1,0 +1,147 @@
+<style>
+  .adapt-table {
+    border-collapse: collapse;
+    width: 100%;
+    font-family: 'Times New Roman', serif;
+    font-size: 13px;
+  }
+
+  .adapt-table caption {
+    caption-side: top;
+    text-align: left;
+    font-weight: bold;
+    margin-bottom: 6px;
+  }
+
+  .adapt-table th,
+  .adapt-table td {
+    border: 1px solid #999;
+    padding: 6px 8px;
+    vertical-align: top;
+  }
+
+  .adapt-table thead th {
+    background-color: #f0f0f0;
+    text-align: center;
+  }
+
+  .adapt-table tbody tr:nth-child(even) {
+    background-color: #fafafa;
+  }
+
+  .adapt-table tbody th {
+    text-align: left;
+  }
+</style>
+<table class="adapt-table">
+  <caption>
+    Табл. 4.6 – Результати вимірювання метрик для секторних діаграм (10 тис.,
+    100 тис. та 1 млн записів)
+  </caption>
+  <thead>
+    <tr>
+      <th rowspan="2">Метрика</th>
+      <th colspan="3">Recharts</th>
+      <th colspan="3">Nivo</th>
+      <th colspan="3">D3</th>
+    </tr>
+    <tr>
+      <th>10&nbsp;000</th>
+      <th>100&nbsp;000</th>
+      <th>1&nbsp;000&nbsp;000</th>
+
+      <th>10&nbsp;000</th>
+      <th>100&nbsp;000</th>
+      <th>1&nbsp;000&nbsp;000</th>
+
+      <th>10&nbsp;000</th>
+      <th>100&nbsp;000</th>
+      <th>1&nbsp;000&nbsp;000</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Час першого рендеру (first paint), мс</th>
+      <td>32.10</td>
+      <td>34.40</td>
+      <td>35.60</td>
+      <td>26.50</td>
+      <td>29.4</td>
+      <td>30.40</td>
+      <td>14.70</td>
+      <td>15.00</td>
+      <td>57.7</td>
+    </tr>
+    <tr>
+      <th>Середній FPS</th>
+      <td>111.76</td>
+      <td>107.95</td>
+      <td>103.20</td>
+
+      <td>53.32</td>
+      <td>31.95</td>
+      <td>21.47</td>
+
+      <td>119.94</td>
+      <td>119.98</td>
+      <td>119.66</td>
+    </tr>
+    <tr>
+      <th>Кількість DOM-вузлів</th>
+      <td>207.54</td>
+      <td>207.49</td>
+      <td>207.44</td>
+
+      <td>173.55</td>
+      <td>173.33</td>
+      <td>173.10</td>
+
+      <td>53.42</td>
+      <td>53.65</td>
+      <td>53.17</td>
+    </tr>
+    <tr>
+      <th>Використана heap-пам’ять, МіБ</th>
+      <td>44.06</td>
+      <td>107.82</td>
+      <td>598.51</td>
+
+      <td>57.93</td>
+      <td>122.79</td>
+      <td>587.60</td>
+
+      <td>61.52</td>
+      <td>95.51</td>
+      <td>517.43</td>
+    </tr>
+    <tr>
+      <th>Середня затримка (event loop lag), мс</th>
+      <td>5.14</td>
+      <td>5.69</td>
+      <td>5.89</td>
+
+      <td>29.57</td>
+      <td>52.47</td>
+      <td>96.41</td>
+
+      <td>4.92</td>
+      <td>5.03</td>
+      <td>5.83</td>
+    </tr>
+    <tr>
+      <th>Середня затримка наведення курсора (hover latency), мс</th>
+      <td>17.92</td>
+      <td>18.68</td>
+      <td>19.54</td>
+
+      <td>31.74</td>
+      <td>58.12</td>
+      <td>83.00</td>
+
+      <td>12.48</td>
+      <td>12.43</td>
+      <td>12.34</td>
+    </tr>
+  </tbody>
+</table>
+<!-- Для комбінацій, де час first paint не логувався, вказано «—». -->

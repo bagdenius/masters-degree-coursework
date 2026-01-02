@@ -1,0 +1,113 @@
+@import 'tailwindcss';
+
+/* lines */
+.animated-line {
+  animation: draw-line 1.5s ease forwards;
+}
+
+@keyframes draw-line {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* points */
+.animated-point {
+  transform-origin: center;
+  transform-box: fill-box;
+
+  opacity: 0;
+  transform: scale(0);
+
+  animation: point-scale-in 1.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+
+@keyframes point-scale-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.2);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* scatter */
+.animated-scatter-point {
+  opacity: 0;
+  transform: scale(0.4);
+  animation: scatterIn 0.45s ease-out forwards;
+}
+
+@keyframes scatterIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+  80% {
+    opacity: 1;
+    transform: scale(1.1);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.scatter-appear {
+  animation: scatterFade 0.35s ease-out forwards;
+}
+
+@keyframes scatterFade {
+  0% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1.3);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Анімація fade-in тільки при першому рендері */
+.scatter-fade .recharts-symbols {
+  opacity: 0;
+  animation: pointFade 0.7s ease forwards;
+}
+
+@keyframes pointFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Базовий стиль для D3-барів */
+
+/* Анімовані бари (як у Recharts – виростають знизу вверх) */
+.bar-animated {
+  transform-box: fill-box;
+  transform-origin: center bottom;
+  animation: d3BarGrow 0.45s cubic-bezier(0.23, 1, 0.32, 1) forwards;
+}
+
+/* Ключові кадри анімації */
+@keyframes d3BarGrow {
+  from {
+    transform: scaleY(0);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}

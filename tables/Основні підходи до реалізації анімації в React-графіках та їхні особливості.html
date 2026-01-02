@@ -1,0 +1,127 @@
+<table style="border-collapse: collapse; width: 100%; font-size: 12pt">
+  <caption style="caption-side: bottom; text-align: left; padding-top: 4px">
+    <b>Таблиця 1.9 – Підходи до реалізації анімації в React-візуалізаціях</b>
+  </caption>
+  <thead>
+    <tr>
+      <th
+        style="
+          border: 1px solid #444;
+          padding: 6px;
+          background: #f0f0f0;
+          text-align: left;
+        "
+      >
+        Підхід
+      </th>
+      <th
+        style="
+          border: 1px solid #444;
+          padding: 6px;
+          background: #f0f0f0;
+          text-align: left;
+        "
+      >
+        Де реалізується
+      </th>
+      <th
+        style="
+          border: 1px solid #444;
+          padding: 6px;
+          background: #f0f0f0;
+          text-align: left;
+        "
+      >
+        Переваги
+      </th>
+      <th
+        style="
+          border: 1px solid #444;
+          padding: 6px;
+          background: #f0f0f0;
+          text-align: left;
+        "
+      >
+        Обмеження / зауваження
+      </th>
+      <th
+        style="
+          border: 1px solid #444;
+          padding: 6px;
+          background: #f0f0f0;
+          text-align: left;
+        "
+      >
+        Типові сценарії
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #444; padding: 6px">
+        Вбудовані анімації бібліотек<br />
+        (Recharts, Nivo тощо)
+      </td>
+      <td style="border: 1px solid #444; padding: 6px">
+        Всередині компонентів бібліотеки візуалізації (через props анімації,
+        налаштування тривалості, easing тощо).
+      </td>
+      <td style="border: 1px solid #444; padding: 6px">
+        Просте підключення «з коробки», мінімум коду на стороні розробника,
+        узгоджені анімації для всіх графіків бібліотеки.
+      </td>
+      <td style="border: 1px solid #444; padding: 6px">
+        Обмежена гнучкість (залежність від API бібліотеки), складніше
+        реалізувати нетипові сценарії або тонко контролювати кожен кадр.
+      </td>
+      <td style="border: 1px solid #444; padding: 6px">
+        Плавна поява серій, оновлення стовпчиків/ліній при зміні даних, базові
+        переходи між станами графіка.
+      </td>
+    </tr>
+    <tr style="background: #fafafa">
+      <td style="border: 1px solid #444; padding: 6px">
+        CSS-транзиції та CSS-анімації
+      </td>
+      <td style="border: 1px solid #444; padding: 6px">
+        На рівні стилів елементів (класи, inline-стилі), пов’язаних із
+        React-компонентами.
+      </td>
+      <td style="border: 1px solid #444; padding: 6px">
+        Добре підходять для м’яких переходів станів UI, легко підтримуються, не
+        потребують складної логіки в JavaScript.
+      </td>
+      <td style="border: 1px solid #444; padding: 6px">
+        Обмежений контроль над анімацією великих наборів даних, складно
+        синхронізувати з обчисленнями візуалізації або перерисовкою
+        Canvas/WebGL.
+      </td>
+      <td style="border: 1px solid #444; padding: 6px">
+        Плавні переходи видимості панелей, появи tooltip’ів, підсвічування
+        серій, зміна кольорів/оприсутності елементів легенди.
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #444; padding: 6px">
+        <code>requestAnimationFrame</code> + <code>useEffect</code> /
+        <code>useRef</code>
+      </td>
+      <td style="border: 1px solid #444; padding: 6px">
+        У власному циклі рендерингу JavaScript, зазвичай у поєднанні з Canvas
+        або WebGL усередині React-компонента.
+      </td>
+      <td style="border: 1px solid #444; padding: 6px">
+        Максимальний контроль над кожним кадром, можливість оптимізувати
+        продуктивність для великих наборів даних або складних анімацій.
+      </td>
+      <td style="border: 1px solid #444; padding: 6px">
+        Складніший у реалізації та відлагодженні код, треба самостійно керувати
+        скасуванням анімації, витоками пам’яті та впливом на FPS інтерфейсу.
+      </td>
+      <td style="border: 1px solid #444; padding: 6px">
+        Плавна анімація прокрутки часових рядів, програвання даних у режимі
+        «timeline», високочастотне оновлення Canvas/WebGL-графіків.
+      </td>
+    </tr>
+  </tbody>
+</table>

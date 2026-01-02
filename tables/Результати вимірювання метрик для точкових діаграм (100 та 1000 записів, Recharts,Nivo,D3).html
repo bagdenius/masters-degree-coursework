@@ -1,0 +1,113 @@
+<style>
+  .adapt-table {
+    border-collapse: collapse;
+    width: 100%;
+    font-family: 'Times New Roman', serif;
+    font-size: 13px;
+  }
+
+  .adapt-table caption {
+    caption-side: top;
+    text-align: left;
+    font-weight: bold;
+    margin-bottom: 6px;
+  }
+
+  .adapt-table th,
+  .adapt-table td {
+    border: 1px solid #999;
+    padding: 6px 8px;
+    vertical-align: top;
+  }
+
+  .adapt-table thead th {
+    background-color: #f0f0f0;
+    text-align: center;
+  }
+
+  .adapt-table tbody tr:nth-child(even) {
+    background-color: #fafafa;
+  }
+
+  .adapt-table tbody th {
+    text-align: left;
+  }
+</style>
+<table class="adapt-table">
+  <caption>
+    Табл. 4.3 – Результати вимірювання метрик для точкових діаграм (100 та 1000
+    записів, Recharts/Nivo/D3)
+  </caption>
+  <thead>
+    <tr>
+      <th rowspan="2">Метрика</th>
+      <th colspan="2">Recharts</th>
+      <th colspan="2">Nivo</th>
+      <th colspan="2">D3</th>
+    </tr>
+    <tr>
+      <th>100 записів</th>
+      <th>1000 записів</th>
+      <th>100 записів</th>
+      <th>1000 записів</th>
+      <th>100 записів</th>
+      <th>1000 записів</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Час першого рендеру (first paint), мс</th>
+      <td>119.6</td>
+      <td>544.9</td>
+      <td>69.5</td>
+      <td>550.1</td>
+      <td>15.1</td>
+      <td>20.7</td>
+    </tr>
+    <tr>
+      <th>Середній FPS</th>
+      <td>99.11</td>
+      <td>51.49</td>
+      <td>118.80</td>
+      <td>118.89</td>
+      <td>119.98</td>
+      <td>119.70</td>
+    </tr>
+    <tr>
+      <th>Середня к-сть DOM-вузлів</th>
+      <td>449.64</td>
+      <td>2250.96</td>
+      <td>297.44</td>
+      <td>1192.68</td>
+      <td>165.00</td>
+      <td>1066.00</td>
+    </tr>
+    <tr>
+      <th>Середнє використання пам'яті, MB (usedJSHeapSize)</th>
+      <td>48.91</td>
+      <td>115.95</td>
+      <td>44.12</td>
+      <td>60.76</td>
+      <td>27.20</td>
+      <td>27.84</td>
+    </tr>
+    <tr>
+      <th>Середня затримка eventLoopLag, мс</th>
+      <td>5.80</td>
+      <td>12.07</td>
+      <td>7.80</td>
+      <td>8.89</td>
+      <td>4.45</td>
+      <td>4.80</td>
+    </tr>
+    <tr>
+      <th>Середня затримка наведення (hoverLatency), мс</th>
+      <td>24.87</td>
+      <td>176.03</td>
+      <td>11.32</td>
+      <td>11.15</td>
+      <td>12.08</td>
+      <td>12.10</td>
+    </tr>
+  </tbody>
+</table>
